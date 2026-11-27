@@ -1,0 +1,28 @@
+{
+  "pretrain": [
+    "SuperLig_2008-2009.csv",
+    "SuperLig_2009-2010.csv",
+    "SuperLig_2010-2011.csv",
+    "SuperLig_2011-2012.csv",
+    "SuperLig_2012-2013.csv",
+    "SuperLig_2013-2014.csv",
+    "SuperLig_2014-2015.csv",
+    "SuperLig_2015-2016.csv",
+    "SuperLig_2016-2017.csv"
+  ],
+  "train": [
+    "SuperLig_2017-2018.csv",
+    "SuperLig_2018-2019.csv",
+    "SuperLig_2019-2020.csv",
+    "SuperLig_2020-2021.csv",
+    "SuperLig_2021-2022.csv",
+    "SuperLig_2022-2023.csv",
+    "SuperLig_2023-2024.csv"
+  ],
+  "validation": [
+    "SuperLig_2024-2025.csv"
+  ],
+  "test": [
+    "SuperLig_2025-2026.csv"
+  ]
+}
