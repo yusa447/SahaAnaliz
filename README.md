@@ -5,7 +5,7 @@ tahmin eden bir derin öğrenme projesidir. Üç sonuç sınıfı vardır:
 ev sahibi galibiyeti, beraberlik ve deplasman galibiyeti.
 
 Sıfırdan eğitilen MLP, eski sezonlardan aktarım öğrenmesi kullanan MLP
-ve temel modeller aynı maçlarda Accuracy ve Macro F1 ile karşılaştırılır.
+ve temel modeller aynı maçlarda Accuracy ve F1 skoru ile karşılaştırılır.
 
 - [Kurulum ve bağımlılıklar](docs/02-kurulum.md)
 - [Veri kaynağı ve sezon ayrımı](docs/03-veri.md)
@@ -33,7 +33,7 @@ eğitimini yürütür. Eğitim 2.440 `train`, doğrulama 342 `validation` maçı
 12 ortak form sütunu yeniden ölçeklenmez. Takım sözlüğü yalnızca eğitimden
 üretilir; bilinmeyen takımın dört boyutlu vektörü sabit sıfırdır.
 Model, Adam (0.001), batch 32 ve CrossEntropyLoss ile en fazla 50 epoch eğitilir;
-doğrulama Macro F1'inde 10 epoch iyileşme olmadığında durur ve en iyi ağırlığı
+doğrulama F1 skorunda 10 epoch iyileşme olmadığında durur ve en iyi ağırlığı
 geri yükler. Eşitlikte önceki en iyi epoch korunur.
 
 Çıktılar `outputs/model_a/` altındadır:
