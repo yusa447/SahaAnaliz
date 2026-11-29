@@ -1,0 +1,31 @@
+# Yerel veriler ve üretilen deney çıktıları
+/data/raw/superlig/*
+!/data/raw/superlig/.gitkeep
+*.csv
+/SuperLig_2017-2026_CSV/
+/data/processed/*
+!/data/processed/.gitkeep
+/outputs/*
+!/outputs/.gitkeep
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.python-runtime/
+.python-runtime.zip
+
+# Diğer yerel ortamlar, arşivler ve kimlik bilgileri
+venv/
+env/
+.env
+.env.*
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.pem
+*.key
+*.p12
+*.pfx
