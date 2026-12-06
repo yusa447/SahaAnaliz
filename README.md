@@ -11,6 +11,7 @@ ve temel modeller aynı maçlarda Accuracy ve F1 skoru ile karşılaştırılır
 - [Veri kaynağı ve sezon ayrımı](docs/03-veri.md)
 - [Doküman haritası](docs/00-harita.md)
 - [Codex çalışma rehberi](AGENTS.md)
+- [Model A sonuçları ve bağımsız test](RESULTS.md)
 
 ## Model A: sıfırdan eğitim
 
